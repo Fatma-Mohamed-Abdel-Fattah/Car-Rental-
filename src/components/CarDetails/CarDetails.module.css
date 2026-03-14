@@ -1,0 +1,50 @@
+.imgContainer {
+   position: relative;
+   /* background-color:blueviolet ; */
+   
+   /* overflow: hidden; */
+}
+.imgContainer .vector {
+   position: absolute;
+   left: 0;
+   top: -80px;
+   width: 100%;
+   z-index:-2;
+   /* height:100%; */
+overflow: hidden;
+  
+}
+
+.imgContainer .audi {
+   position: absolute;
+   left: 0px;
+   top: -50%;
+   transform:translateY(50%) ;
+   width: 70%;
+   overflow:hidden ;
+   
+}
+
+.whyChoosepopularBtn {
+   display: block ;
+   margin-left: 0% !important;
+}
+@media  (max-width:767px) {
+    .imgContainer .audi {
+      display: none;
+
+   }
+   .whyChoosepopularBtn{
+      margin: auto !important;
+      /* background-color:darkblue !important; */
+   }
+}
+.text h6 {
+   font-size :24px;
+   font-weight: 500;
+   color:rgb(33, 37, 41);
+   line-height:29px;
+}
+.text small {
+   color:rgba(33, 37, 41, 0.75);
+}

@@ -1,0 +1,21 @@
+.footer {
+   background-color:#051C34;
+   color:white;
+   padding-top:40px;
+   /* padding-bottom: 0; */
+}
+.ourProductDiv ul, 
+.aboutCarRent ul,
+.resources ul,
+.followUs ul{
+list-style: none;
+padding: 0;
+}
+.ourProductDiv ul li a,
+.aboutCarRent ul li a,
+.resources ul li a,
+.followUs ul li a{
+   text-decoration: none;
+   color:white;
+   text-transform: capitalize;
+}
